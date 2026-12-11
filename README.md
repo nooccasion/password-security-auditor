@@ -140,4 +140,4 @@ Interested in Computer Science, Cybersecurity, Network Security, and Digital For
 
 ---
 
-*This project is actively being developed as part of my independent learning in Python programming and cybersecurity.*
+*This project is actively being developed as part of my independent learning in Python programming and cybersecurity.
