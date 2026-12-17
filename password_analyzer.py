@@ -2,7 +2,7 @@ import string
 
 def check_length(password):
     return len(password) >= 12
-def check_uppercase(password):
+def has_uppercase(password):
     return any(char.isupper() for char in password)
 def has_lowercase(password):
     return any(char.islower() for char in password)
@@ -23,7 +23,7 @@ def analyze_password(password):
     return results
 
 def calculate_score(results):
-    score = sum(result.values())
+    score = sum(results.values())
 
     return score
 
@@ -63,5 +63,5 @@ if __name__ == "__main__":
     print(f"Strength: {report['strength']}")
     print(f"Score: {report['score']}/5")
 
-    for check, passed in report["checks"].items();
+    for check, passed in report["checks"].items():
         print(f"{check}: {'Passed' if passed else 'Failed'}")
